@@ -1,0 +1,19 @@
+# Flutter SDK directory in this workspace (very large, already version controlled)
+/flutter/
+
+# Flutter/Dart build and tool directories
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# OS-specific/IDE files
+.DS_Store
+.idea/
+.vscode/
+*.iml
+
+# Log files
+*.log
+shoplino/php_error.log
